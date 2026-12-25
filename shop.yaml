@@ -13,7 +13,7 @@ spec:
     spec:
       containers:
         - name: shop
-          image: ghcr.io/abir-011/shop:3afcd41
+          image: ghcr.io/abir-011/shop:a357b87
           ports:
             - containerPort: 8000
           readinessProbe:
